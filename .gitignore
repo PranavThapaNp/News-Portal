@@ -1,0 +1,21 @@
+# Python virtual environment
+News/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Database
+*.db
+*.sqlite3
+
+# Environment files
+.env
+
+# Node modules
+news-frontend/node_modules/
+
+# Logs
+*.log
